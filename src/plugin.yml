@@ -1,0 +1,52 @@
+name: Core
+main: core.Main
+version: 1.0
+api-version: 1.21
+depend:
+  - mcMMO
+  
+commands:
+  clear:
+    description: Limpa o inventário de um jogador
+  desencantar:
+    description: Comando de desencantar itens
+  fly:
+    description: Ativa ou desativa o modo de voo
+  killmobs:
+    description: Mata todas as entidades (exceto jogadores) do mundo atual
+  gm:
+    description: Altera o modo de jogo
+    aliases: [gamemode]
+  cc:
+    description: Apaga chat de todos
+    aliases: [clearchat]
+  point:
+    description: Comando para setar pontos de teleporte.
+  spawn:
+    description: Teleporta para o spawn.
+  mina:
+    description: Teleporta para a mina.
+  terrenos:
+    description: Mundo de construção.
+  arena:
+    description: Teleporta para a arena.
+  vip:
+    description: Área VIP.
+  sign:
+    description: Editor de placa.
+  enchant:
+    description: Encanta itens.
+  fakes:
+    description: Ver jogadores com IP duplicados.
+  speed:
+    description: Comando de velocidade.
+  heal:
+    description: Cura você ou outro jogador
+  g:
+    description: Manda mensagem para todos do servidor.
+  cores:
+    description: muda o formato das cores.
+  crystal:
+    description: muda o formato das cores.
+  mcstatus:
+    description: muda o formato das cores.

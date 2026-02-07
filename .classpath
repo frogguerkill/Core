@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/Computador/Desktop/Minecraft Servidor/bundler/libraries/spigot-api-1.21.1-R0.1-SNAPSHOT.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Computador/Desktop/Minecraft Servidor/bundler/libraries/bungeecord-chat-1.20-R0.2.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Computador/Desktop/Minecraft Servidor/plugins/LuckPerms-Bukkit-5.5.26.jar"/>
+	<classpathentry kind="lib" path="C:/Users/Computador/Desktop/Minecraft Servidor/bundler/libraries/guava-32.1.2-jre.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
