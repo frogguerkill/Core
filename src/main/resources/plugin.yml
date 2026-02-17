@@ -1,0 +1,156 @@
+name: Core
+version: '2.0.0'
+main: core.Main
+api-version: '1.20'
+author: Server Team
+description: Core plugin with essential features
+website: https://github.com/frogguerkill/Core
+
+commands:
+  fly:
+    description: Toggle fly mode
+    usage: /fly [player]
+    permission: core.fly
+    aliases: [voar]
+  
+  sign:
+    description: Edit sign text
+    usage: /sign <line> <text>
+    permission: core.sign
+  
+  heal:
+    description: Heal player
+    usage: /heal [player]
+    permission: core.heal
+    aliases: [curar]
+  
+  speed:
+    description: Change player speed
+    usage: /speed <1-10> [player]
+    permission: core.speed
+    aliases: [velocidade]
+  
+  fakes:
+    description: Manage fake players
+    usage: /fakes <add|remove|list> [name]
+    permission: core.fakes
+  
+  point:
+    description: Point management
+    usage: /point <add|remove|set> <player> <amount>
+    permission: core.point
+  
+  clear:
+    description: Clear inventory
+    usage: /clear [player]
+    permission: core.clear
+    aliases: [ci, clearinventory]
+  
+  gm:
+    description: Change gamemode
+    usage: /gm <0|1|2|3> [player]
+    permission: core.gamemode
+    aliases: [gamemode, modo]
+  
+  cc:
+    description: Clear chat
+    usage: /cc
+    permission: core.clearchat
+    aliases: [clearchat, limparchat]
+  
+  enchant:
+    description: Enchant item
+    usage: /enchant <enchantment> <level>
+    permission: core.enchant
+    aliases: [encantar]
+  
+  killmobs:
+    description: Kill all mobs
+    usage: /killmobs [radius]
+    permission: core.killmobs
+    aliases: [matarmobs]
+  
+  desencantar:
+    description: Disenchant item
+    usage: /desencantar
+    permission: core.disenchant
+    aliases: [disenchant]
+  
+  spawn:
+    description: Teleport to spawn
+    usage: /spawn
+  
+  mina:
+    description: Teleport to mine
+    usage: /mina
+  
+  terrenos:
+    description: Teleport to plots
+    usage: /terrenos
+    aliases: [plots]
+  
+  arena:
+    description: Teleport to arena
+    usage: /arena
+    aliases: [pvp]
+  
+  vip:
+    description: Open VIP menu
+    usage: /vip
+  
+  g:
+    description: Global chat
+    usage: /g <message>
+    aliases: [global]
+  
+  cores:
+    description: Choose chat color
+    usage: /cores
+    aliases: [colors, cor]
+  
+  vanish:
+    description: Toggle vanish mode
+    usage: /vanish [player]
+    permission: core.vanish
+    aliases: [v]
+
+permissions:
+  core.*:
+    description: Grants all core permissions
+    default: op
+    children:
+      core.fly: true
+      core.fly.other: true
+      core.sign: true
+      core.heal: true
+      core.heal.other: true
+      core.speed: true
+      core.speed.other: true
+      core.fakes: true
+      core.point: true
+      core.clear: true
+      core.clear.other: true
+      core.gamemode: true
+      core.gamemode.other: true
+      core.clearchat: true
+      core.enchant: true
+      core.killmobs: true
+      core.disenchant: true
+      core.vanish: true
+      core.vanish.see: true
+      
+  core.fly:
+    description: Allows using fly command
+    default: op
+    
+  core.fly.other:
+    description: Allows changing fly mode of other players
+    default: op
+    
+  core.vanish:
+    description: Allows using vanish command
+    default: op
+    
+  core.vanish.see:
+    description: Allows seeing vanished players
+    default: op

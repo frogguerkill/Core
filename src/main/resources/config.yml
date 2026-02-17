@@ -1,0 +1,134 @@
+# ========================================
+#          CORE PLUGIN CONFIGURATION
+# ========================================
+
+# Database Configuration
+mysql:
+  host: 'localhost'
+  port: 3306
+  database: 'minecraft'
+  user: 'root'
+  password: 'password'
+  # Connection pool settings
+  pool:
+    maximum-pool-size: 10
+    minimum-idle: 2
+    connection-timeout: 30000
+    idle-timeout: 600000
+    max-lifetime: 1800000
+
+# Server Messages
+messages:
+  prefix: '&8[&6Core&8]&r '
+  no-permission: '&cYou do not have permission to use this command.'
+  player-not-found: '&cPlayer not found or offline.'
+  player-only: '&cThis command can only be used by players.'
+  invalid-usage: '&cInvalid usage! Use: {usage}'
+  cooldown: '&cYou must wait {time} before using this again.'
+  
+  # Command-specific messages
+  fly:
+    enabled: '&aFly mode enabled!'
+    disabled: '&cFly mode disabled!'
+    enabled-other: '&aFly mode enabled for {player}!'
+    disabled-other: '&cFly mode disabled for {player}!'
+    
+  heal:
+    healed: '&aYou have been healed!'
+    healed-other: '&a{player} has been healed!'
+    
+  speed:
+    changed: '&aSpeed set to {speed}!'
+    changed-other: '&aSpeed set to {speed} for {player}!'
+    invalid-value: '&cSpeed must be between 1 and 10!'
+    
+  teleport:
+    success: '&aTeleported to {location}!'
+    cooldown: '&cWait {time} before teleporting again!'
+    
+  clear:
+    cleared: '&aInventory cleared!'
+    cleared-other: '&aInventory cleared for {player}!'
+    
+  clearchat:
+    cleared: '&aChat cleared by {player}!'
+
+# Teleport Locations
+teleports:
+  spawn:
+    world: 'world'
+    x: 0.5
+    y: 100.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+    cooldown: 0
+    
+  mina:
+    world: 'world'
+    x: 100.5
+    y: 64.0
+    z: 100.5
+    yaw: 0.0
+    pitch: 0.0
+    cooldown: 10
+    
+  terrenos:
+    world: 'world'
+    x: -100.5
+    y: 64.0
+    z: -100.5
+    yaw: 0.0
+    pitch: 0.0
+    cooldown: 10
+    
+  arena:
+    world: 'world'
+    x: 0.5
+    y: 64.0
+    z: 200.5
+    yaw: 0.0
+    pitch: 0.0
+    cooldown: 5
+
+# Feature Settings
+features:
+  # Maintenance mode
+  maintenance:
+    enabled: false
+    message: '&c&lSERVER IN MAINTENANCE\n&7We will be back soon'
+    
+  # Server list settings
+  motd:
+    online: '&a&lSERVER ONLINE\n&7Online: &f{online}&7/&f{max}'
+    full: '&6&lSERVER FULL\n&eWait for a slot'
+    
+  # Join settings
+  join:
+    teleport-to-spawn: true
+    hide-join-message: true
+    hide-quit-message: true
+    
+  # Protection settings
+  protection:
+    disable-explosions: true
+    protect-farmland: true
+    
+  # Propellant settings (jump pads)
+  propellants:
+    enabled: true
+    vertical-strength: 1.3
+    
+# Default player settings
+defaults:
+  chat-color: '&7'
+  permission-group: 'default'
+
+# VIP Settings
+vip:
+  gui-title: '&6&lVIP Menu'
+  items:
+    # Add your VIP items here
+
+# Vanished players (managed by plugin)
+vanishedPlayers: []
