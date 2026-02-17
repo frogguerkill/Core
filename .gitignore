@@ -1,1 +1,175 @@
-/bin/
+# ========================================
+# Java & Maven
+# ========================================
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ========================================
+# IDE & Editors
+# ========================================
+
+# Eclipse
+.metadata
+.settings/
+.classpath
+.project
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+.idea_modules/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# ========================================
+# Operating System
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ========================================
+# Minecraft Server
+# ========================================
+
+# Server files (if testing)
+server.properties
+banned-ips.json
+banned-players.json
+ops.json
+whitelist.json
+usercache.json
+*.jar.old
+
+# World files
+world/
+world_nether/
+world_the_end/
+
+# Logs
+logs/
+crash-reports/
+
+# ========================================
+# Plugin Specific
+# ========================================
+
+# Config backups
+config.yml.bak
+*.old
+
+# Test servers
+test-server/
+test/
+
+# Database
+*.db
+*.sqlite
+
+# ========================================
+# Build & Deployment
+# ========================================
+
+# Build output
+build/
+dist/
+
+# Deployment
+deploy/
+
+# ========================================
+# Other
+# ========================================
+
+# Temporary files
+*.tmp
+*.temp
+
+# Backup files
+*.backup
+backup/
+
+# Node modules (if using any Node tools)
+node_modules/
+
+# Environment variables
+.env
+.env.local
